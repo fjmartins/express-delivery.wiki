@@ -1,0 +1,27 @@
+Bom seus ladrão de manga do vizinho, pra melhor visibilidade e melhor manutenção do código vamos definir um padrão para declarações em geral. 
+
+**ID SEM ACENTOS, CARACTERES ESPECIAIS E NÚMEROS **
+
+Usados no layout - TIPO_CLASSE_VALOR:
+btn_principalactivity_enviar
+txt_cadastraractivity_cancelar
+edt_loginactivity_entrar
+
+Strings - CLASSE_VALOR:
+principalactivity_enviar
+cadastraractivity_cancelar
+loginactivity_entrar
+
+Activitys - NomeFuncaoActivity:
+AnuncioCadastroActivity
+UsuarioLoginActivity
+UsuarioCadastroActivity
+
+Quem lembrar de algo, só colaborar!!
+
+
+
+
+
+
+
