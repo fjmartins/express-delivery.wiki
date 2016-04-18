@@ -3,18 +3,18 @@ Bom seus ladrão de manga do vizinho, pra melhor visibilidade e melhor manutenç
 **ID SEM ACENTOS, CARACTERES ESPECIAIS E NÚMEROS **
 
 Usados no layout - TIPO_CLASSE_VALOR:
-btn_principalactivity_enviar
-txt_cadastraractivity_cancelar
+btn_principalactivity_enviar,
+txt_cadastraractivity_cancelar,
 edt_loginactivity_entrar
 
 Strings - CLASSE_VALOR:
-principalactivity_enviar
-cadastraractivity_cancelar
+principalactivity_enviar,
+cadastraractivity_cancelar,
 loginactivity_entrar
 
 Activitys - NomeFuncaoActivity:
-AnuncioCadastroActivity
-UsuarioLoginActivity
+AnuncioCadastroActivity,
+UsuarioLoginActivity,
 UsuarioCadastroActivity
 
 Quem lembrar de algo, só colaborar!!
