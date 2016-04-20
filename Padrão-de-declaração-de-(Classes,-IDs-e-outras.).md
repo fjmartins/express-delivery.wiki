@@ -2,7 +2,7 @@ Bom seus ladrão de manga do vizinho, pra melhor visibilidade e melhor manutenç
 
 ### IDENTIFICADORES SEM ACENTOS, CARACTERES ESPECIAIS E NÚMEROS
 
-* Usados no layout - TIPO_CLASSE_VALOR:
+* IDs no layout - TIPO_CLASSE_VALOR:
 ```
 btn_principalactivity_enviar
 txt_cadastraractivity_cancelar
