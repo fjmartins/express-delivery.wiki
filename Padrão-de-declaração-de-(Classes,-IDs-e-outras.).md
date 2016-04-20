@@ -1,6 +1,6 @@
 Bom seus ladrão de manga do vizinho, pra melhor visibilidade e melhor manutenção do código vamos definir um padrão para declarações em geral. 
 
-### ID SEM ACENTOS, CARACTERES ESPECIAIS E NÚMEROS
+### IDENTIFICADORES SEM ACENTOS, CARACTERES ESPECIAIS E NÚMEROS
 
 * Usados no layout - TIPO_CLASSE_VALOR:
 ```
