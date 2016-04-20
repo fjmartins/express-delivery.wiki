@@ -22,6 +22,12 @@ AnuncioCadastroActivity
 UsuarioLoginActivity
 UsuarioCadastroActivity
 ```
+
+* Nomes dos layouts: nome_da_classe_correspondente
+```
+anuncio_cadastro_activity
+```
+
 Quem lembrar de algo, só colaborar!!
 
 
