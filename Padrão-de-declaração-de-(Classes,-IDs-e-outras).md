@@ -6,7 +6,7 @@ Bom seus ladrão de manga do vizinho, pra melhor visibilidade e melhor manutenç
 ```
 btn_main_activity_send
 txt_user_register_activity_cancel
-edt_loginactivity_login
+edt_login_activity_login
 ```
 
 * Strings - CLASSE_VALOR:
